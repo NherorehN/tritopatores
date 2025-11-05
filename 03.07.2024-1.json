@@ -1,0 +1,25 @@
+{
+    "name": "Briana Clay",
+    "age": 6,
+    "address": {
+        "street": "Jermaine Garden",
+        "city": "South Scottberg",
+        "state": "Montana",
+        "zip": "46685"
+    },
+    "contact": {
+        "phone": "(436)512-5573x83090",
+        "servicePhone": "800520935"
+    },
+    "birthday": "2019-05-02",
+    "ip": "156.151.54.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin really gun upon skill. Seat stage administration common candidate. Resource most it meeting what heart environmental third.",
+        "bio": "Order audience cell sign plan. Reason garden statement. Attorney per my wrong everyone international.\nCut economic at job. Watch mention behavior continue several recent."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
