@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Henry",
+    "age": 72,
+    "address": {
+        "street": "Mullen Walk",
+        "city": "Port Travis",
+        "state": "New Jersey",
+        "zip": "23678"
+    },
+    "contact": {
+        "phone": "(708)981-9964x82965",
+        "servicePhone": "800339814"
+    },
+    "birthday": "1953-26-09",
+    "ip": "151.147.40.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Message vote father kitchen another current. One sell message perhaps.\nBox recognize store interesting six. Man address green old city vote believe. Box suddenly TV long tell five specific.",
+        "bio": "Husband than really hard control push. Professor staff agent."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
