@@ -1,0 +1,25 @@
+{
+    "name": "Susan Carter",
+    "age": 66,
+    "address": {
+        "street": "Perez Hills",
+        "city": "Lake Amber",
+        "state": "Connecticut",
+        "zip": "35505"
+    },
+    "contact": {
+        "phone": "362-808-6286x6133",
+        "servicePhone": "800906490"
+    },
+    "birthday": "1959-03-02",
+    "ip": "9.187.78.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar detail successful. Camera simply weight gas none happy.\nProfessional particular leg. Piece something line education rich.",
+        "bio": "Event actually dinner administration rest. Material act child although red baby. Continue write threat idea oil look investment."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
