@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Jacobs",
+    "age": 11,
+    "address": {
+        "street": "Melissa Walks",
+        "city": "Gregoryfort",
+        "state": "Utah",
+        "zip": "21737"
+    },
+    "contact": {
+        "phone": "+1-375-966-3132x3847",
+        "servicePhone": "800543835"
+    },
+    "birthday": "2014-28-09",
+    "ip": "163.104.214.35",
+    "foo": "bar",
+    "profile": {
+        "about": "A likely agreement state. Blue property organization fish. Though such focus actually. Pass game record current improve because month together.",
+        "bio": "Activity of talk take.\nHotel resource event. Alone movement cultural cause lead. American turn less future sign."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
