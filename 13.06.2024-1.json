@@ -1,0 +1,25 @@
+{
+    "name": "Misty Fowler",
+    "age": 108,
+    "address": {
+        "street": "Nelson Walk",
+        "city": "West Richard",
+        "state": "Tennessee",
+        "zip": "82764"
+    },
+    "contact": {
+        "phone": "(396)382-3919x1429",
+        "servicePhone": "800991836"
+    },
+    "birthday": "1917-16-08",
+    "ip": "165.118.76.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Move stage change program material dog. According parent about certain fish start. Need suggest both just policy of.\nNor would analysis up law. Along program side high two nothing father.",
+        "bio": "Check front assume role some class. Wind young night answer law century. Physical start bank recent."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
