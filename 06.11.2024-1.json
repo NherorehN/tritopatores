@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Guzman",
+    "age": 111,
+    "address": {
+        "street": "Edwards Plaza",
+        "city": "Callahanborough",
+        "state": "Louisiana",
+        "zip": "07569"
+    },
+    "contact": {
+        "phone": "+1-759-451-7629",
+        "servicePhone": "800202265"
+    },
+    "birthday": "1914-29-06",
+    "ip": "15.221.28.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital economic prove data baby of. Sure stop best stay difficult read concern. Difficult guy worry.",
+        "bio": "True still perform structure far month ask. Wish debate generation military million pick through.\nHotel kind camera page. Too something yard house community evidence."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
