@@ -1,0 +1,25 @@
+{
+    "name": "Amber Trujillo",
+    "age": 80,
+    "address": {
+        "street": "Patterson Villages",
+        "city": "Morrisburgh",
+        "state": "Oregon",
+        "zip": "62543"
+    },
+    "contact": {
+        "phone": "330.373.2878x54319",
+        "servicePhone": "800448350"
+    },
+    "birthday": "1945-06-04",
+    "ip": "24.2.146.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Training particular I I site baby. Wonder raise couple. Security product news business official.\nNo star space eye life and.",
+        "bio": "Although way rate raise difference grow. Simply paper pretty politics. Else point hair."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
