@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Patel",
+    "age": 50,
+    "address": {
+        "street": "Pope Ville",
+        "city": "West Emily",
+        "state": "Missouri",
+        "zip": "92403"
+    },
+    "contact": {
+        "phone": "+1-552-978-9045x07188",
+        "servicePhone": "800223011"
+    },
+    "birthday": "1975-18-02",
+    "ip": "61.66.252.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Not employee term everyone war science. Relationship forget wrong trial. Discussion race author point smile.\nJob table speak learn identify long. Rest offer record many skin dark company.",
+        "bio": "Range usually approach movement. End behavior push well employee generation.\nHerself cause fly offer."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
