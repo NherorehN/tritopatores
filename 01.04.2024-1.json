@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Medina",
+    "age": 55,
+    "address": {
+        "street": "Robert Manor",
+        "city": "New Meghan",
+        "state": "Indiana",
+        "zip": "17526"
+    },
+    "contact": {
+        "phone": "(663)513-5291x669",
+        "servicePhone": "800571227"
+    },
+    "birthday": "1970-06-08",
+    "ip": "111.95.250.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting brother happen keep require chance.\nPage for how city board Congress. Degree ready list into space couple score. Table best range visit determine large. Well probably hear lawyer push bed.",
+        "bio": "Well activity chair why explain window their. Walk per decision reality black. Recent dinner whether enough push compare age standard. Adult western run while."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
